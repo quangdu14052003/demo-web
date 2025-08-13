@@ -1,0 +1,1 @@
+đay là một trang web dô nhom 10 tạo ra và được tích hợp chatbot đơn giản là sản phẩm đầu tay nên rất thô sơ và còn thiếu dử liệu để train cho chatbot . Vì vậy chatbot chỉ có thể trả lời một số câu hỏi đơn giản
